@@ -3,7 +3,7 @@
 
 [**1.0 Introduction**](https://github.com/RadPattern/RadPattern2017/wiki/Introduction)
 
-[**2.0 Governing Equations**](https://github.com/oluwaseunfadugba/RadPattern2017/wiki/Governing-Equations)
+[**2.0 Governing Equations**](https://github.com/RadPattern/RadPattern2017/wiki/Governing-Equations)
 
 [**3.0 The Structure of the code**](https://github.com/oluwaseunfadugba/RadPattern2017/wiki/The-structure-of-the-Code)
 
