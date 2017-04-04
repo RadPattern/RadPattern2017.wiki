@@ -11,4 +11,4 @@ The aim of this project is to explain the influence of radiation pattern on ampl
 This program requires the type of force (point force, force dipole, double couple or single couple) that radiation pattern should be generated for. The program also requires the type of wave e.g. P-, SV- or SH- waves and the rock properties through they propagate. The project will show the amplitude variation in a time step over a grid specified by the user. The default source input waveform in this program is a Gaussian function. Lastly, we can display the waveform at a particular epicentral distance after incorporating the influence of radiation pattern for the particular waveform as input.
 
 
-[**Back to homepage**](https://github.com/oluwaseunfadugba/RadPattern2017/wiki)
+[**Back to homepage**](https://github.com/RadPattern/RadPattern2017/wiki)
