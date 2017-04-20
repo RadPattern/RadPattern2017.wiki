@@ -1,4 +1,4 @@
-**3.0 Installation Instruction**
+**4.0 Installation Instruction**
 
 This program is fully documented and can be found on GitHub. The organization name is RadPattern2017.
 
