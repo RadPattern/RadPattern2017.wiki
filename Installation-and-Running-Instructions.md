@@ -1,0 +1,47 @@
+**3.0 Installation Instruction**
+
+This program is fully documented and can be found on GitHub. The organization name is RadPattern2017.
+
+To download the code, use this on the terminal
+
+> git clone https://github.com/RadPattern/RadPattern2017.git
+
+The inputs are specified in a file named parameter.in. The content include the following:
+
+> model_name     model1       
+> force_type     point_force   // other capabilities include single_couple, double_couple and force_dipole
+> alpha          3             // P-wave velocity
+> beta           1.5           // S-wave velocity
+> time_step      1             
+> total_time     10             
+> waveform       wavelet.f     // Source time function. Default is a Gaussian function based on total time and time step
+> length_x         20          // domain size in x - direction
+> length_y         20          // domain size in y - direction
+> n_x            101           // number of points required
+> n_y            101
+> moment         7.8           // seismic moment
+> density        2.7   
+>
+> logfile_path   ./data/logfile.txt   // paths to the logfile
+> outputfile_path  second_simulation  // output filename
+
+
+To compile the program, type
+
+> make cleanall;
+> make
+
+To run the program using parameters specifed in the parameter.in file, type
+
+> ./myprogram parameter.in
+
+
+** Output **
+Two outputs will be produced. They are xxxx_dipl.txt and xxxx_rad_patt.txt.
+The files contain the dispalcement and radiation pattern results, respectively.
+
+
+
+Enjoy!
+
+[**Back to homepage**](https://github.com/RadPattern/RadPattern2017/wiki)
