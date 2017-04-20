@@ -45,15 +45,15 @@ To compile the program, type
 >
 > make
 
-To run the program using parameters specifed in the parameter.in file, type
+To run the program using parameters specified in the parameter.in file, type
 
 > ./myprogram parameter.in
 
 ** Output **
 
-Two outputs will be produced. They are xxxx_dipl.txt and xxxx_rad_patt.txt.
+Two outputs will be produced. They are xxxx_dipl.txt and xxxx_rad_patt.txt while xxxx is the output filename specified in parameter.in file.
 
-The files contain the dispalcement and radiation pattern results, respectively.
+The files contain the displacement and radiation pattern results, respectively.
 
 
 
