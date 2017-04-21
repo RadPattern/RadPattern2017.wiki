@@ -12,7 +12,7 @@ where Rad_Px and Rad_Py are amplitude of the radiation pattern of P-wave in the 
 
 The structure of the displacement output is:
 
-| x | y |
+| x = --| y = -- |
 | --| --|
 
 | displ_P | displ_SH | displ_SV | 
