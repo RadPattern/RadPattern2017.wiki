@@ -10,24 +10,6 @@ The structure of the code comprises of some input data into a system of codes to
 
 **3.1 Input**
 
-The input parameters are passed into the code using a parameters.in file. The input file consists of the following parameters:
-
-a.	Types of forces: Single couple, double couple, force dipole or point force.
-
-b.	Types of waves: P, SV or SH.
-
-c.	P- and S-wave velocities and density of the domain.
-
-d.	Time step – dt.
-
-e.	Total time – T.
-
-f.	Input waveform at source. The default in the program is a Gaussian function.
-
-g.	Grid:    i. dimensions x and y
-                ii. grid spacing: dx and dy.
-
-h.	Moment, C1
 
 
 **3.2 System**
