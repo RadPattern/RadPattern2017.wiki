@@ -28,3 +28,6 @@ d.	**Point force**
 
 <p align "center">
 [[/images/displ_Point.png]]
+
+https://github.com/RadPattern/RadPattern2017/wiki/Governing-Equations
+
