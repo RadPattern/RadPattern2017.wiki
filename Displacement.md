@@ -30,7 +30,7 @@ d.	**Point force**
 [[/images/displ_Point.png]]
 
 
-[Back to Governing Equatios](https://github.com/RadPattern/RadPattern2017/wiki/Governing-Equations)
+[Back to Governing Equations](https://github.com/RadPattern/RadPattern2017/wiki/Governing-Equations)
 
 [**Back to homepage**](https://github.com/RadPattern/RadPattern2017/wiki)
 
