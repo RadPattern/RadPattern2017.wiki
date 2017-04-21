@@ -17,7 +17,6 @@ The structure of the code comprises of some input data into a system of codes to
 
 **3.3 Output**
 
-The output of the program includes a log file and an output binary file. The binary file contains the radiation patterns and the displacements at respective grid centers.
 
 **3.4 Post-processing using MATLAB**
 
