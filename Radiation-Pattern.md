@@ -1,4 +1,4 @@
-2.1 Radiation Pattern
+**2.1 Radiation Pattern**
 
 These radiation pattern changes with different sources and equations have been developed to model them. The following equations can be used to determine the P-, SV- and SH- wave radiation patterns.
 
