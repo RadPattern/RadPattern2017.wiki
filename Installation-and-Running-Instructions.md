@@ -6,7 +6,7 @@ The documentation is also supported by doxygen. To run the doxygen, type
 
 > doxygen doxy
 
-The html and latex folders will be generated in the current directory. In the html, click on index.html to view the documentation or run the latex script to convert the documentation to pdf.
+Html and latex folders will be generated in the current directory. In the html, click on index.html to view the documentation or run the latex script to convert the documentation to pdf.
 
 To download the code, use this on the terminal
 
