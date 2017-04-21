@@ -5,5 +5,6 @@
   * [[The Structure of the code]]
     * [[Input Parameters]]
     * [[System]]
+    * [[Output]]
   * [[Installation and Running Instructions]]
   * [[References]]
