@@ -19,6 +19,6 @@ g.	Grid:    i. dimensions x and y
 
 h.	Moment, C1
 
-[** Back to the structure of the code**](https://github.com/RadPattern/RadPattern2017/wiki/The-structure-of-the-Code)
+[Back to the structure of the code](https://github.com/RadPattern/RadPattern2017/wiki/The-structure-of-the-Code)
 
 [**Back to homepage**](https://github.com/RadPattern/RadPattern2017/wiki)
