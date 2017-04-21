@@ -1,6 +1,10 @@
 **3.3 Output**
 
-The output of the program includes a log file and an output binary file. The binary file contains the radiation patterns and the displacements at respective grid centers.
+The output of the program includes a log file and two output files. The log file contains the parameters that were supplied by the user. Also, the output files contains the radiation patterns and the displacements at respective grid centers, respectively. The output files are named using name supplied by the user in the parameter.in file.
+
+The structure of the radiation pattern output is:
+
+| x | y | Rad_Px | Rad_Py | Rad_SHx | Rad_SHy | Rad_SVx | Rad_SVy | 
 
 [Back to the structure of the code](https://github.com/RadPattern/RadPattern2017/wiki/The-structure-of-the-Code)
 
