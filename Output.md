@@ -15,11 +15,11 @@ The structure of the displacement output is:
 | x = --| y = -- |
 | --| --|
 
-| displ_P | displ_SH | displ_SV | 
-|---------|----------|----------|
-| --      | --       |   --     | 
+| t | displ_P | displ_SH | displ_SV | 
+|-- |---------|----------|----------|
+|-- |   --    |    --    |    --    | 
 
-where displ_P, displ_SH and displ_SV are dispalcements at location (x,y), respectively. 
+where t represents time, and displ_P, displ_SH and displ_SV are displacements at location (x,y), respectively. 
 
 
 [Back to the structure of the code](https://github.com/RadPattern/RadPattern2017/wiki/The-structure-of-the-Code)
