@@ -11,5 +11,7 @@ https://github.com/RadPattern/RadPattern2017/wiki/Radiation-Pattern
 
 2.2 Displacement 
 
+https://github.com/RadPattern/RadPattern2017/wiki/Displacement
+
 
 [**Back to homepage**](https://github.com/RadPattern/RadPattern2017/wiki)
