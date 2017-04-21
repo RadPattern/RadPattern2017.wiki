@@ -10,8 +10,6 @@ The structure of the code comprises of some input data into a system of codes to
 
 [**3.1 Input**](https://github.com/RadPattern/RadPattern2017/wiki/Input-Parameters)
 
-[**1.0 Introduction**]
-
 [**3.2 System**](https://github.com/RadPattern/RadPattern2017/wiki/System)
 
 [**3.3 Output**](https://github.com/RadPattern/RadPattern2017/wiki/Output)
