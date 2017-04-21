@@ -5,6 +5,7 @@ The output of the program includes a log file and two output files. The log file
 The structure of the radiation pattern output is:
 
 | x | y | Rad_Px | Rad_Py | Rad_SHx | Rad_SHy | Rad_SVx | Rad_SVy | 
+|---|---|--------|--------|---------|---------|---------|---------| 
 
 [Back to the structure of the code](https://github.com/RadPattern/RadPattern2017/wiki/The-structure-of-the-Code)
 
