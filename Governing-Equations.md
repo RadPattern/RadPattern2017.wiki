@@ -7,6 +7,8 @@ Radiation pattern has been studied greatly in the field of seismology. Figure 2 
 
 2.1 Radiation Pattern
 
+https://github.com/RadPattern/RadPattern2017/wiki/Radiation-Pattern
+
 2.2 Displacement 
 
 
