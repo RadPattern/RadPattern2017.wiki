@@ -1,6 +1,6 @@
 **3.3 Output**
 
-The output of the program includes a log file and two output files. The log file contains the parameters that were supplied by the user. Also, the output files contains the radiation patterns and the displacements at respective grid centers, respectively. The output files are named using name supplied by the user in the parameter.in file.
+The output of the program includes a log file and two output files. The log file contains the parameters that were supplied by the user. Also, the output files contains the radiation patterns and the displacements at respective grid centers, respectively. The output filenames are xxxx_rad_patt.txt and xxxx_displ.txt for radiation pattern and displacement, respectively where the xxxx represents the output filename supplied by the user in the parameter.in file.
 
 The structure of the radiation pattern output is:
 
