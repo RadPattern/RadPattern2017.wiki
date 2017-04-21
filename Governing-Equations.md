@@ -5,13 +5,11 @@
 
 Radiation pattern has been studied greatly in the field of seismology. Figure 2 shows theoretical radiation pattern of P- and S-waves from a strike slip fault oriented in the E-W direction. In the P-wave radiation pattern, the first motion in the first and third quadrants is positive (compression) while the first motion in the second and fourth quadrant is negative (dilation). The nodal planes in the P-wave radiation pattern are the E-W and N-S axes. It can be observed that the amplitude of the propagating P-wave is zero at locations on the nodal planes. Note that the amplitude of the S-wave radiation pattern is not zero on the nodal planes.
 
-2.1 Radiation Pattern
+The equations for the radiation pattern and displacement field calculations are presented in the following sections:
 
-https://github.com/RadPattern/RadPattern2017/wiki/Radiation-Pattern
+[**2.1 Radiation Pattern**](https://github.com/RadPattern/RadPattern2017/wiki/Radiation-Pattern)
 
-2.2 Displacement 
-
-https://github.com/RadPattern/RadPattern2017/wiki/Displacement
+[**2.2 Displacement**](https://github.com/RadPattern/RadPattern2017/wiki/Displacement)
 
 
 [**Back to homepage**](https://github.com/RadPattern/RadPattern2017/wiki)
