@@ -3,6 +3,6 @@
   * [[Introduction]]
   * [[Governing Equations]]
   * [[The Structure of the code]]
-    *[[Input Parameters]]
+    * [[Input Parameters]]
   * [[Installation and Running Instructions]]
   * [[References]]
