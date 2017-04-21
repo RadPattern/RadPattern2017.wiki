@@ -2,5 +2,6 @@ Andrej Gosar (2014). Analysis of the Impact of Fault Mechanism Radiation Pattern
 
 Stone Water Ripple Clipart [Internet: Last visited 4/3/2017] https://clipartfest.com/categories/view/b4b464c1465e70fd62f1a14dbbbdc81b3604131c/stone-water-ripple-clipart.html
 
+Global Seismology Class Notes (Dr. Charles Langston, Fall 2015). CERI, The University of Memphis, Memphis, TN.
 
 [**Back to homepage**](https://github.com/RadPattern/RadPattern2017/wiki)
