@@ -8,6 +8,8 @@ The structure of the radiation pattern output is:
 |---|---|--------|--------|---------|---------|---------|---------| 
 | - | - |   --   |   --   |    --   |    --   |    --   |    --   | 
 
+where Rad_Px and Rad_Py are amplitude of the radiation pattern of P-wave in the x- and y- directions, respectively. The same is true for SH and SV waves.
+
 [Back to the structure of the code](https://github.com/RadPattern/RadPattern2017/wiki/The-structure-of-the-Code)
 
 [**Back to homepage**](https://github.com/RadPattern/RadPattern2017/wiki)
