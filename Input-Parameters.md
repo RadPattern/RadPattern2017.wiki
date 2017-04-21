@@ -1,4 +1,4 @@
-** 3.1 Input Parameters**
+**3.1 Input Parameters**
 
 The input parameters are passed into the code using a parameters.in file. The input file consists of the following parameters:
 
