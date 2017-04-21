@@ -2,6 +2,8 @@
 * [[Home]]
   * [[Introduction]]
   * [[Governing Equations]]
+    * [[Radiation Pattern]]
+    * [[Displacement]]
   * [[The Structure of the code]]
     * [[Input Parameters]]
     * [[System]]
