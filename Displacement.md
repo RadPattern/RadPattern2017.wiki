@@ -1,4 +1,4 @@
-2.2 Displacement 
+**2.2 Displacement**
 
 The displacement (amplitude) of the waves can also be modeled using the following equations for different sources as they propagate from the source. 
 
