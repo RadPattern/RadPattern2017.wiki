@@ -12,6 +12,10 @@ To download the code, use this on the terminal
 
 > git clone https://github.com/RadPattern/RadPattern2017.git
 
+This program has two branches: master and MPI. Master branch runs the program in serial i.e. one processor while MPI branch can run the program in parallel. **Please note that the number of processors must be a power of 2.** To switch to the MPI branch, use
+
+> git checkout MPI 
+
 The inputs are specified in a file named parameter.in. The content include the following:
 
 > model_name     model1       
@@ -53,7 +57,18 @@ To compile the program, type
 
 To run the program using parameters specified in the parameter.in file, type
 
+For serial computing, use
+
 > ./myprogram parameter.in
+
+For parallel computing, use
+
+> mpirun -n NUMBEROFPROCESSORS ./myprogram parameter.in
+
+e.g. to use 16 processors, use noting that the number of processors must be a power of 2.
+
+> mpirun -n 16 ./myprogram parameter.in
+
 
 ** Output **
 
