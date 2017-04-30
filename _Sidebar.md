@@ -7,6 +7,8 @@
   * [[The Structure of the code]]
     * [[Input Parameters]]
     * [[System]]
+      *[[Flowchart for Serial Branch]]
+      *[[Flowchart for MPI Branch]]
     * [[Output]]
     * [[Post processing using MATLAB]]
   * [[Installation and Running Instructions]]
