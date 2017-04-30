@@ -14,8 +14,11 @@ e.	Total time – T.
 
 f.	Input waveform at source. The default in the program is a Gaussian function.
 
-g.	Grid:    i. dimensions length_x and length_y
-                ii. number of points in each direction: n_x and n_y.
+g.	Grid:    
+
+        i. dimensions length_x and length_y
+                
+        ii. number of points in each direction: n_x and n_y.
 
 h.	Moment, C1
 
