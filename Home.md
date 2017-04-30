@@ -7,8 +7,6 @@
 
 [**3.0 The Structure of the code**](https://github.com/RadPattern/RadPattern2017/wiki/The-structure-of-the-Code)
 
-    [**3.0 The Structure of the code**](https://github.com/RadPattern/RadPattern2017/wiki/The-structure-of-the-Code)
-
 [**4.0 Installation and Running Instructions**](https://github.com/RadPattern/RadPattern2017/wiki/Installation-and-Running-Instructions)
 
 [**5.0 References**](https://github.com/RadPattern/RadPattern2017/wiki/References)
