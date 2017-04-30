@@ -7,10 +7,6 @@
 
 
 <p align "center">
-[[/images/hierachy.png]]
-
-
-<p align "center">
 [[/images/loop_MPI.png]]
 
 
