@@ -1,6 +1,9 @@
 <p align "center">
 [[/images/flow_chart_MPI.png]]
 
+<p align "center">
+[[/images/processors_MPI.png]]
+
 
 <p align "center">
 [[/images/grid_MPI.png]]
