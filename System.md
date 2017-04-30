@@ -1,6 +1,6 @@
 **3.2 System**
 
-The system is the heart of the code. The code is written in C++. The flow chart of the system is discussed below and the flow chart in figure 4.
+The system is the heart of the code. The code is written in C++. We have two different branches in the project: serial and MPI versions. The serial branch is the version that uses one node automatically while the MPI version has the capability to use many nodes in parallel using MPI library. The flow chart of the system is discussed below.
 
 
 <p align "center">
