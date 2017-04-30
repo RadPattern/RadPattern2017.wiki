@@ -5,8 +5,7 @@
 [[/images/Structure.png]]
 
 
-The structure of the code
- comprises of some input data into a system of codes to produce output files (Fig. 3). These output files will be post-processed using MATLAB or Paraview for visualization. The components of the code are discussed in the following subsections.
+The structure of the code can be subdivided into four major parts. We have an input section, system which is the seat of the main code, output section and a post-processed code to visualize the output (Fig. 3). These output files will be post-processed using MATLAB or Paraview for visualization. The above components of the program are discussed in the following subsections:
 
 [**3.1 Input**](https://github.com/RadPattern/RadPattern2017/wiki/Input-Parameters)
 
