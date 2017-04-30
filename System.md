@@ -5,7 +5,7 @@ The system is the heart of the code. The code is written in C++. The flow chart 
 
 [**3.2.1 Serial Branch**](https://github.com/RadPattern/RadPattern2017/wiki/Input-Parameters)
 
-[**3.2.2 MPI Branch**](https://github.com/RadPattern/RadPattern2017/wiki/System)
+[**3.2.2 MPI Branch**](https://github.com/RadPattern/RadPattern2017/wiki/Flowchart-for-MPI-Branch)
 
 
 
