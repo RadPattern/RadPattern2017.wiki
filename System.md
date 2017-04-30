@@ -4,7 +4,7 @@ The system is the heart of the code. The code is written in C++. The flow chart 
 
 
 <p align "center">
-[[/images/flow_chart.png]]
+[[/images/flow_chart_serial.png]]
 
 
 
@@ -69,9 +69,6 @@ d.	Write the radiation pattern and displacements at respective coordinates in th
 
 <p align "center">
 [[/images/flow_chart_MPI.png]]
-
-<p align "center">
-[[/images/flow_chart_serial.png]]
 
 
 <p align "center">
