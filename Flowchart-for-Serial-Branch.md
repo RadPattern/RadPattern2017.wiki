@@ -1,4 +1,4 @@
-3.2.1 Flowchart for serial version
+3.2.1 Flowchart for serial version of the code.
 
 <p align "center">
 [[/images/flow_chart_serial.png]]
