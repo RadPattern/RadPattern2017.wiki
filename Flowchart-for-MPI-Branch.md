@@ -20,6 +20,7 @@ The first thing in this version of the code is to initialize the MPI library. Th
 
 
 2. **Get size and rank**
+
 Size is the total number of processors requested by the user while rank is the specific number assigned to each processor. The rank of a processor is used to give task to it. In this project, we constrained the number of processors (i.e. size) to be a power of 2. 
 
 3. **Welcome message from the first processor (Rank 0)**
@@ -37,6 +38,7 @@ The next thing all the processors do is to generate a Gaussian function using th
 6.  **Mesh generation**
 
 The figure shows an example of subdividing a domain among four(4) processors. The rank of the processors are 0, 1, 2 and 3. My_xstart, my_xend, my_ystart and my_yend represents the start and end indices along x- and y- direction, respectively.
+Length_x and length_y specify the dimension of the domain while n_x and n_y specify the number of nodes required along each directions, respectively.
 
 <p align "center">
 [[/images/processors_MPI.png]]
