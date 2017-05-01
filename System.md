@@ -9,6 +9,9 @@ The system is the heart of the code. The code is written in C++. We have two dif
 
 [**3.2.3 Hierarchy of the used libraries**](https://github.com/RadPattern/RadPattern2017/wiki/Hierarchy-of-the-used-libraries)
 
+.
+
+.
 
 
 
