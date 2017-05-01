@@ -5,6 +5,8 @@ Several libraries were written to perform the above functions. The diagram below
 <p align "center">
 [[/images/hierachy.png]]
 
+Figure 7: Hierarchy of the used libraries
+
 **1. struct.h**
 
 This struct contains the structs used in this project. the structs are Parameters, displacement and radiation_pattern. This library is at the base of the project.
