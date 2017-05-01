@@ -37,7 +37,11 @@ This library is at the next level in the hierarchy. It contains functions used t
 
 This library is at the same level with the compute_displ library. It contains functions used to determine the radiation pattern for different wave types. The results are written in a radiation_pattern structure.
 
-9. main.cpp
+9. write_2_file.cpp/h
+
+This library is at the next level in the hierarchy. It contains functions used to write the results from the dispalcement and radiation pattern to file. The name of the file is specified by the user in the parameter.in file.
+
+10. main.cpp
 
 This is at the top of the libraries. It contains the body of the code that calls all the libraries and use the parameter.in as in input.
 
