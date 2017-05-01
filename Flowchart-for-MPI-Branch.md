@@ -3,6 +3,7 @@
 <p align "center">
 [[/images/flow_chart_MPI.png]]
 
+Figure 5: Flow chart for MPI version
 
 
 
@@ -43,6 +44,7 @@ Length_x and length_y specify the dimension of the domain while n_x and n_y spec
 <p align "center">
 [[/images/processors_MPI.png]]
 
+Figure 6: Sample of MPI process using four (4) nodes showing concept of my_x[/y]start and my_x[/y]end.
 
 The grid parameters i.e. x, y, dx and dy are used to create a mesh of the domain. The grid centers are formulated in Cartesian coordinate but they are not stored. Each of the processors determine its own start and end index along the x- and y-directions. We following formulars are used by each processors to determine these indices.
 
