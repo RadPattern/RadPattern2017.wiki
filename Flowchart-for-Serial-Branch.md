@@ -4,7 +4,7 @@
 [[/images/flow_chart_serial.png]]
 
 
-The components of the flowchart is presented below:
+Figure 4: The components of the flowchart is presented below:
 
 
 
