@@ -30,7 +30,7 @@ c.	Determine the displacements.
 
 d.	Write the radiation pattern and displacements at respective coordinates in the output file.
 
-5.	**Close the output and log files**
+5.	**Close the output, log files and stop the timer**
 
 8.	**Stop the program**
 
