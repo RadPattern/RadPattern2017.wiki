@@ -1,4 +1,4 @@
-3.2.3 Hierarchy of the used libraries
+**3.2.3 Hierarchy of the used libraries**
 
 Several libraries were written to perform the above functions. The diagram below shows the hierarchy of the libraries and the following sections describes the levels.
 
