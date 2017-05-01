@@ -2,7 +2,8 @@
 
 Several libraries were written to perform the above functions. The diagram below shows the hierarchy of the libraries and the following sections describes the levels.
 
-
+<p align "center">
+[[/images/hierachy.png]]
 
 1. struct.h
 
