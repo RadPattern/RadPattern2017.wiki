@@ -4,6 +4,7 @@
 <p align "center">
 [[/images/Structure.png]]
 
+Figure 3: Structure of the code.
 
 The structure of the code can be subdivided into four major parts. We have an input section, system which is the seat of the main code, output section and a post-processed code to visualize the output (Fig. 3). These output files will be post-processed using MATLAB or Paraview for visualization. The above components of the program are discussed in the following subsections:
 
